@@ -20,48 +20,37 @@ ou
 $tableau = array(0=>2, 1=>3, 2=>"hello");
 
 
-tableau.push("hello again");
+array_push($tableau, "hello again");
 
  ` [2, 3, "hello", "hello again"] `
 
-var tableau = tableau.join("");
+count($tableau);
 
- ` "23hellohello again" `
+ ` 4 `
 
-var tableau = tableau.split("");
-
- ` ["2", "3", "h", "e", "l", "l", "o", "h", "e", "l", "l", "o", " ", "a", "g", "a", "i", "n"] `
-
-tableau.length;
-
- ` 18 `
-
-tableau[1];
+$tableau[1];
 
  ` "3" `
 
 
-# Functions
+# Les functions
 
-* function sayHello(name) {
+* function $sayHello(name) {
 
-   console.log("Hello " + name + " !");
+   echo "Hello " + name + " !";
 
 }
 
-sayHello("Sam");
+$sayHello("Sam");
 
  ` "Hello Sam !" `
 
-* var function = sayByeBye(name) {
+* function $sayByeBye(name) {
 
-   console.log("Bye Bye " + name + " !");
+   echo "Bye Bye " + name + " !";
 
 }
-
-sayByeBye("Antoine");
-
- ` "Bye Bye Antoine !" `
+`
 
 # Loops
 
