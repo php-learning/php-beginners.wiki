@@ -52,13 +52,13 @@ $sayHello("Sam");
 }
 `
 
-# Loops
+# Les boucles for
 
 * for 
 
-for (var i=0; i<10; i++) {
+for ($i=0; $i<10; $i++) {
 
-  console.log("compteur : " + compteur);
+  echo "compteur : " + compteur;
 
 }
 
@@ -74,11 +74,11 @@ for (var i=0; i<10; i++) {
 
 * while
 
-var compteur;
+$compteur;
 
-while (compteur < 5) {
+while ($compteur < 5) {
 
-console.log("compteur : " + compteur);
+echo "compteur : " + compteur;
 
 }
 
@@ -92,26 +92,26 @@ console.log("compteur : " + compteur);
 
  ` compteur : 4 `
 
-# Conditions
+# Les conditions
 
 * if
 
-var result = "La France à gagné !";
+$result = "La France à gagné !";
  
-if (result === "La France à gagné !") {
+if ($result === "La France à gagné !") {
 
-console.log("Hourra !");
+echo "Hourra !";
 
 } 
 
-else if ( result === "Match ex aequo !") {
+else if ( $result === "Match ex aequo !") {
 
-console.log("Zut !")
+echo "Zut !";
 
 }
 
 else {
 
-console.log("Oh noon...");
+echo "Oh noon...";
 
 }
