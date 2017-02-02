@@ -1,3 +1,6 @@
+<?php
+
+
 # Les variables
 
 $nomDeVariable = 4;
@@ -9,7 +12,7 @@ $nomDeVariable = true;
 
 # Les Tableaux
 
-$tableau = [ ]; 
+$tableau = []; 
 ou 
 $tableau = array();
 
@@ -31,66 +34,6 @@ count($tableau);
 $tableau[1];
 
  ` "3" `
-
-
-# Les functions
-
-* function $sayHello(name) {
-
-   echo "Hello " + name + " !";
-
-}
-
-$sayHello("Sam");
-
- ` "Hello Sam !" `
-
-* function $sayByeBye(name) {
-
-   echo "Bye Bye " + name + " !";
-
-}
-`
-
-# Les boucles for
-
-* for 
-
-for ($i=0; $i<10; $i++) {
-
-  echo "compteur : " + compteur;
-
-}
-
- ` compteur : 0 `
-
- ` compteur : 1 `
-
- ` compteur : 2 `
-
- ` compteur : 3 `
-
- ` compteur : 4 `
-
-* while
-
-$compteur;
-
-while ($compteur < 5) {
-
-echo "compteur : " + compteur;
-
-}
-
- ` compteur : 0 `
-
- ` compteur : 1 `
-
- ` compteur : 2 `
-
- ` compteur : 3 `
-
- ` compteur : 4 `
 
 # Les conditions
 
@@ -115,3 +58,80 @@ else {
 echo "Oh noon...";
 
 }
+
+
+# Les boucles for
+
+* for 
+
+for ($i=0; $i<5; $i++) {
+
+  echo "compteur : ". $compteur;
+
+}
+
+ ` compteur : 0 `
+
+ ` compteur : 1 `
+
+ ` compteur : 2 `
+
+ ` compteur : 3 `
+
+ ` compteur : 4 `
+
+* while
+
+$compteur;
+
+while ($compteur < 5) {
+
+      echo "compteur : ". $compteur;
+      $compteur++;
+}
+
+ ` compteur : 0 `
+
+ ` compteur : 1 `
+
+ ` compteur : 2 `
+
+ ` compteur : 3 `
+
+ ` compteur : 4 `
+
+* foreach()
+
+$couleurs = array("rouge", "vert", "bleu", "jaune");
+
+foreach ($couleurs as $valeur) {
+  echo "$valeur";
+}
+
+ ` rouge `
+ ` vert `
+ ` bleu `
+ ` jaune `
+
+$couleursDesFormes = array("cercle"=>"rouge", "rond"=>"vert", "triangle"=>"bleu");
+
+foreach ($couleursDesFormes as $clef => $valeur) {
+    echo "Clé : ".$clef."; Valeur : ".$valeur." ";
+}
+
+ `Clé : cercle; Valeur : rouge  `
+ `Clé : rond; Valeur : vert  `
+ `Clé : triangle; Valeur : bleu  `
+
+
+# Les functions
+
+* function $sayHello($name) {
+
+   return "Hello ".$name." !";
+
+}
+
+$sayHello("Sam");
+
+ ` "Hello Sam !" `
