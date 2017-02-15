@@ -26,7 +26,7 @@ password VARCHAR(50) NOT NULL
 
 `
 if ($conn->query($sql) === TRUE) {
-    echo "Table MyGuests created successfully";
+    echo "Table created successfully";
 } else {
     echo "Error creating table: " . $conn->error;
 }
@@ -43,6 +43,18 @@ $conn->close();
 $sql = "SELECT * FROM users";
 `
 // users étant le nom de la table et * va chercher toutes les colonnes
+
+### Insérer des valeurs 
+
+$sql = "INSERT INTO users (surname, password)
+VALUES ('Samuel', 'freeman')";
+
+if ($conn->query($sql) === TRUE) {
+    echo "New record created successfully";
+} else {
+    echo "Error: " . $sql . "<br>" . $conn->error;
+}
+
 
 ### Trouver une valeurs dans une colonne
 
@@ -67,3 +79,8 @@ if ($result->num_rows > 0) {
     echo "0 results";
 }
 
+### Avec une variable 
+
+$nom = "Samuel";
+
+$sql = "SELECT * FROM users WHERE username = ".$nom." ";
