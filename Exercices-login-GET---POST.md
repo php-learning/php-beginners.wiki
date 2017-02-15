@@ -17,4 +17,5 @@ $_POST[nomdevariable]
 
 ### 2 - Aller voir dans la base de donnée si ces valeurs existent ( SELECT ) 
 
-### 3 - Utiliser le formulaire dans la partie code du github et récupérer les valeurs cette fois-ci envoyé en post vers connexion.php. Cette page retourne true si c'est bon ou false si il logins ne correspondent pas. 
+### 3 - Utiliser le formulaire dans la partie code du github et récupérer les valeurs cette fois-ci envoyé en post vers connexion.php. Cette page retourne true si c'est bon ou false si les logins ne correspondent pas. 
+
