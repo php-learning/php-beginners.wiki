@@ -4,8 +4,8 @@ Pour récupérer des données dans l'url on utilise GET :
 
 ex : www.nomdedomaine.com?username=sam&password=test
 
-$_GET['username'] ---> "sam"
-$_GET['password'] ---> "test"
+$_GET['username'] &#x2192; "sam"
+$_GET['password'] &#x2192; "test"
 
 Pour transférer des données entre fichiers on utilise en général POST
 
