@@ -17,9 +17,8 @@ if ($conn->connect_error) {
 ## Requête pour créer un table
 $sql = "CREATE TABLE users (
 id INT(6) AUTO_INCREMENT PRIMARY KEY,
-firstname VARCHAR(30) NOT NULL,
-lastname VARCHAR(30) NOT NULL,
-email VARCHAR(50) NOT NULL
+username VARCHAR(30) NOT NULL,
+password VARCHAR(50) NOT NULL
 )";
 `
 
@@ -43,3 +42,14 @@ $conn->close();
 `
 $sql = "SELECT * FROM users";
 `
+// users étant le nom de la table et * va chercher toutes les colonnes
+
+### Trouver une valeurs dans une colonne
+
+$sql = "SELECT * FROM users WHERE username = sam"
+
+// retourne les lignes où le username vaut sam
+
+$sql = "SELECT username, password FROM users"
+
+// va chercher uniquement les colonnes username et password dans la base
