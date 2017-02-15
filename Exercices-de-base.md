@@ -18,6 +18,6 @@ $ages = [17,8,42,68]; // ages associés aux prénoms ex : Jérémy a 8 ans
 
 ### 5 - Faites de même en utilisant foreach()
 
-### 6 - Inclure du HTML pour mieu présenter les résultats ! 
+### 6 - Inclure du HTML pour mieux présenter les résultats ! 
 
 `ex : echo "<p>".$prenom."</p>";`
