@@ -6,6 +6,8 @@ $ages = [17,8,42,68]; // ages associés aux prénoms ex : Jérémy a 8 ans
 
 `Pour afficher : var_dump(), echo ou print `
 
+## Exercices
+
 ### 1 - Afficher les valeurs d'un tableau une a une avec un boucle for.
 
 ### 2 - Afficher les valeurs d'un tableau une a une avec une boucle for SI leur age est supérieur à 18.
