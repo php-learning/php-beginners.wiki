@@ -13,7 +13,7 @@ $_POST[nomdevariable]
 
 ## Exercices
 
-### 1 - créer une page connexion.php et lui passer un "username" et un "password" dans l'url. Récupérer les valeurs et vérifier qu'elles correspondent aux vrais valeurs
+### 1 - créer une page connexion.php et lui passer un "username" et un "password" dans l'url. Récupérer les valeurs et vérifier qu'elles correspondent aux vrais valeurs ( définies dans le code ) 
 
 ### 2 - Aller voir dans la base de donnée si ces valeurs existent ( SELECT ) 
 
