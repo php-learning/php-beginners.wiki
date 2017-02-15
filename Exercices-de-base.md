@@ -1,7 +1,7 @@
 ## Données
 
-$prenoms = ["Samuel", "Jérémy", "Arnold", "Sylvie"];</br>
-$noms = ["Freeman", "Gerald", "Silver, Stalone"];</br>
+$prenoms = ["Samuel", "Jérémy", "Arnold", "Sylvie"];<br>
+$noms = ["Freeman", "Gerald", "Silver, Stalone"];<br>
 $ages = [17,8,42,68]; // ages associés aux prénoms ex : Jérémy a 8 ans
 
 `Pour afficher : var_dump(), echo ou print `
