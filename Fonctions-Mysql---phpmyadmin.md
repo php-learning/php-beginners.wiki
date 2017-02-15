@@ -53,3 +53,17 @@ $sql = "SELECT * FROM users WHERE username = sam"
 $sql = "SELECT username, password FROM users"
 
 // va chercher uniquement les colonnes username et password dans la base
+
+Ex pour récupérer les valeurs en utilisant fetch_assoc : 
+
+$result = $conn->query($sql);
+
+if ($result->num_rows > 0) {
+    // output data of each row
+    while($row = $result->fetch_assoc()) {
+        echo "id: " . $row["id"]. " - Name: " . $row["username"]. " " . $row["password"]. "<br>";
+    }
+} else {
+    echo "0 results";
+}
+
