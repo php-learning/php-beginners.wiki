@@ -1,0 +1,20 @@
+# get et post
+
+Pour récupérer des données dans l'url on utilise GET : 
+
+ex : www.nomdedomaine.com?username=sam&password=test
+
+$_GET['username'] ---> "sam"
+$_GET['password'] ---> "test"
+
+Pour transférer des données entre fichiers on utilise en général POST
+
+$_POST[nomdevariable]
+
+## Exercices
+
+### 1 - créer une page connexion.php et lui passer un "username" et un "password" dans l'url. Récupérer les valeurs et vérifier qu'elles correspondent aux vrais valeurs
+
+### 2 - Aller voir dans la base de donnée si ces valeurs existent ( SELECT ) 
+
+### 3 - Utiliser le formulaire dans la partie code du github et récupérer les valeurs cette fois-ci envoyé en post vers connexion.php. Cette page retourne true si c'est bon ou false si il logins ne correspondent pas. 
