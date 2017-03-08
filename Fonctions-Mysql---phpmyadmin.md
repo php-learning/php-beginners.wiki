@@ -15,6 +15,7 @@ if ($conn->connect_error) {
 } 
 `
 ## Requête pour créer un table
+`
 $sql = "CREATE TABLE users (
 id INT(6) AUTO_INCREMENT PRIMARY KEY,
 username VARCHAR(30) NOT NULL,
@@ -36,6 +37,7 @@ if ($conn->query($sql) === TRUE) {
 
 `
 $conn->close();
+`
 
 # Code pour créer une base 
 
