@@ -113,7 +113,8 @@ foreach ($couleurs as $valeur) {
  ` bleu `
  ` jaune `
 
-$couleursDesFormes = array("cercle"=>"rouge", "rond"=>"vert", "triangle"=>"bleu");
+$couleursDesFormes = array("cercle"=>"rouge", "rond"=>"vert", "triangle"=>"bleu"); 
+ou $couleursDesFormes = ["cercle"=>"rouge", "rond"=>"vert", "triangle"=>"bleu"];
 
 foreach ($couleursDesFormes as $clef => $valeur) {
     echo "Clé : ".$clef."; Valeur : ".$valeur." ";
