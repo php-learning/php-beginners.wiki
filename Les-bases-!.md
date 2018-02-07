@@ -1,5 +1,4 @@
-<?php
-
+En haut de page : <?php
 
 # Les variables
 
